@@ -1,0 +1,9 @@
+# YouTube: 6 доменов
+
+# Домены
+ggpht.com
+googlevideo.com
+yt3.googleusercontent.com
+ytimg.com
+ytimg.l.google.com
+yting.com
