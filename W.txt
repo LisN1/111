@@ -1,0 +1,14 @@
+jnn-pa.googleapis.com
+returnyoutubedislikeapi.com
+signaler-pa.youtube.com
+wide-youtube.l.google.com
+www.youtube.com
+youtu.be
+youtube-nocookie.com
+youtube-ui.l.google.com
+youtube.com
+youtubeembeddedplayer.googleapis.com
+youtubei.googleapis.com
+youtubekids.com
+yt-video-upload.l.google.com
+yt.be
