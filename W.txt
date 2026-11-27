@@ -1,3 +1,6 @@
+ggpht.com
+i.ytimg.com
+i9.ytimg.com
 jnn-pa.googleapis.com
 returnyoutubedislikeapi.com
 signaler-pa.youtube.com
@@ -12,3 +15,9 @@ youtubei.googleapis.com
 youtubekids.com
 yt-video-upload.l.google.com
 yt.be
+yt3.ggpht.com
+yt3.googleusercontent.com
+yt4.ggpht.com
+ytimg.com
+ytimg.l.google.com
+yting.com
