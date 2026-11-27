@@ -1,3 +1,6 @@
+# YouTube: 23 доменов
+
+# Домены
 ggpht.com
 i.ytimg.com
 i9.ytimg.com
