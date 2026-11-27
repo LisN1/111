@@ -1,4 +1,4 @@
-# YouTube: 6 доменов
+# YouTube: 12 доменов
 
 # Домены
 googlevideo.com
