@@ -1,6 +1,3 @@
-# YouTube: 12 доменов
-
-# Домены
 googlevideo.com
 manifest.googlevideo.com
 rr1---sn-gvnuxaxjvh-jx3z.googlevideo.com
