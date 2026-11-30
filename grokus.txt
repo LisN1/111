@@ -1,0 +1,7 @@
+razer.com
+razerzone.com
+razersynapse.com
+razerapi.com
+chromasdk.io
+cloudfront.net
+amazonaws.com
